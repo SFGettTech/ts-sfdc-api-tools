@@ -1,0 +1,13 @@
+{
+  "name": "phone-formatter",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "express": "^4.19.2",
+    "libphonenumber-js": "^1.11.7"
+  },
+  "scripts": {
+    "start": "node index.js"
+  }
+}
