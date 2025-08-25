@@ -5,7 +5,7 @@
   "private": true,
   "dependencies": {
     "express": "^4.19.2",
-    "libphonenumber-js": "^1.11.7"
+    "libphonenumber-js": "^1.12.13"
   },
   "scripts": {
     "start": "node index.js"
